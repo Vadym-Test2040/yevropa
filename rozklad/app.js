@@ -171,3 +171,6 @@ $('now').onclick=()=>{setNow();load()};
 $('form').onsubmit=e=>{e.preventDefault();load()};
 $('more').onclick=()=>load(true);
 setNow();
+
+// Додаток на головному екрані: див. sw.js
+if('serviceWorker'in navigator&&location.protocol==='https:'||location.hostname==='localhost')navigator.serviceWorker?.register('sw.js').catch(()=>{});
