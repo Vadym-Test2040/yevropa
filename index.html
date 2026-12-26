@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Подорожі Європою</title>
+<meta name="claude:search" content="Сайт-путівник про подорожі Європою українською мовою. Читач обирає місяць і бачить, куди краще їхати, переглядає три залізничні маршрути на тиждень і практичні поради. Вигляд: ілюстрований залізничний плакат із червоним потягом на віадуку, горами та озером. Travel guide, landing page.">
+<meta name="description" content="Шість місць, три маршрути потягом і практичні поради для подорожі Європою.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0b1730);--ink:light-dark(#0d1f45,#f3efe6);
+--blue:light-dark(#1646a0,#12326f);--red:light-dark(#d42a20,#ff6a55);--onred:light-dark(#fff,#1c0503);
+--peach:light-dark(#ffcf96,#3a2348);
+--sky:light-dark(#ffcf96,#14204a);--sky2:light-dark(#ff9f86,#5b3a72);--sun:light-dark(#fff3d0,#f5ecd0);
+--far:light-dark(#d98fa0,#3f3a78);--mid:light-dark(#6a6fb5,#2b3570);--near:light-dark(#27509f,#182758);
+--snow:light-dark(#ffe9df,#a9a6d8);--lake:light-dark(#3f7fd0,#1c3a80);--lake2:light-dark(#1646a0,#12326f);
+--stone:light-dark(#f7dcc0,#8a7fa8);--shade:light-dark(#cf9f94,#5d5486);--win:light-dark(#ffe9b8,#ffd76a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px,(100vw - 1240px)/2)}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,7vw,76px)}h2{font-size:clamp(34px,4.6vw,52px)}h3{font-size:28px}
+p{margin:0;max-width:62ch}a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+/* Перший екран */
+.hero{background:linear-gradient(var(--sky),var(--sky2) 75%);position:relative;display:flex;flex-direction:column;min-height:min(100svh,900px)}
+nav{display:flex;flex-wrap:wrap;gap:0 22px;padding:10px max(5vw,16px,(100vw - 1240px)/2)}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.intro{padding:clamp(16px,3vw,40px) max(5vw,16px,(100vw - 1240px)/2) 0;display:grid;gap:16px;justify-items:start}
+.intro p{font-size:19px;max-width:44ch}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--red);color:var(--onred);font-weight:700;text-decoration:none;border-radius:4px}
+.hero>svg{display:block;width:100%;flex:1 1 340px;min-height:300px;margin-top:-10px}
+
+/* Напрямки */
+.months{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 14px}
+.months button{font:600 16px "Sofia Sans",sans-serif;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:4px;background:none;color:inherit;cursor:pointer}
+.months button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:36px 28px;margin-top:26px}
+.cards article{display:grid;gap:8px;align-content:start}
+.cards svg{display:block;width:100%;border-radius:4px}
+.cards small{font-size:15px;font-weight:600}
+.cards [hidden]{display:none}
+
+/* Маршрути */
+.routes{background:var(--blue);color:#fff}
+.routes article{padding:28px 0;border-top:2px solid #ffffff55}
+.routes h2+p{margin:12px 0 30px}
+.line{display:flex;gap:6px;margin:16px 0 10px;padding:0;list-style:none}
+.line li{background:#ffcf96;color:#0d1f45;padding:12px;border-radius:4px;line-height:1.2}
+.line b{display:block;font-size:18px}.line span{font-size:15px}
+@media(max-width:600px){.line{flex-direction:column}.line li{flex:none!important}}
+
+/* Поради */
+.tips{background:var(--peach)}
+.tips dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 40px;margin:28px 0 0}
+.tips dt{font:800 25px/1.1 "Sofia Sans Condensed","Arial Narrow",sans-serif;margin-bottom:6px}.tips dd{margin:0}
+footer{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;padding:26px max(5vw,16px,(100vw - 1240px)/2)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <nav aria-label="Головне меню"><a href="#places">Куди поїхати</a><a href="#routes">Маршрути</a><a href="#tips">Поради</a></nav>
+  <div class="intro">
+    <h1>Подорожі Європою</h1>
+    <p>Шість місць, три маршрути потягом на тиждень і поради, які варто прочитати до купівлі квитків.</p>
+    <a class="btn" href="#places">Обрати місяць і місце</a>
+  </div>
+  <svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Червоний потяг їде кам’яним віадуком над гірським озером">
+    <defs><linearGradient id="lk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--lake)"/><stop offset="1" stop-color="var(--lake2)"/></linearGradient></defs>
+    <circle cx="745" cy="150" r="58" fill="var(--sun)"/>
+    <path fill="var(--far)" d="M0 300 110 215Q150 190 185 220L270 285 400 170Q425 150 450 172L575 280 700 215Q740 195 780 222L870 270 1010 130Q1035 108 1060 135L1200 260V420H0Z"/>
+    <path fill="var(--mid)" d="M0 350 90 300 260 120Q282 98 304 122L430 262 520 325 640 290 800 340 905 205Q925 184 946 206L1070 330 1200 290V430H0Z"/>
+    <path fill="var(--snow)" d="M282 105Q293 108 304 122L352 176 322 170 306 196 284 168 256 186 236 146 260 120Q271 107 282 105ZM925 191Q936 194 946 206L985 246 958 242 942 262 924 240 896 250 884 232 905 205Q915 193 925 191Z"/>
+    <path fill="var(--near)" d="M0 380Q140 320 290 365T560 385Q700 350 860 378T1200 345V440H0Z"/>
+    <path fill="url(#lk)" d="M0 418H1200V560H0Z"/>
+    <path stroke="var(--sun)" stroke-width="4" stroke-linecap="round" opacity=".55" d="M690 445H800M715 462H775M640 482H700M790 500H870"/>
+    <g id="town"><path fill="var(--stone)" d="M905 372h34v50h-34zM945 385h44v37h-44zM995 378h38v44h-38zM862 388h38v34h-38z"/><path fill="var(--shade)" d="M925 372h14v50h-14zM972 385h17v37h-17zM1019 378h14v44h-14z"/><path fill="var(--red)" d="M901 372 922 306 943 372ZM940 385 967 362 994 385ZM990 378 1014 356 1038 378ZM857 388 881 367 905 388Z"/><path fill="var(--win)" d="M917 384h9v13h-9zM954 395h8v10h-8zM1004 390h8v11h-8zM876 397h8v10h-8z"/></g>
+    <g id="arches"></g>
+    <path fill="var(--shade)" d="M0 338H1200V346H0Z"/><path fill="var(--stone)" d="M0 326H1200V338H0Z"/>
+    <g id="train"></g>
+  </svg>
+</header>
+
+<main>
+<section class="band" id="places">
+  <h2>Коли ви їдете?</h2>
+  <div class="months" id="months" role="group" aria-label="Місяць подорожі"></div>
+  <p id="count" aria-live="polite"></p>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section class="band routes" id="routes">
+  <h2>Три маршрути потягом</h2>
+  <p>Кожен розрахований на сім ночей і не потребує авто. Час у дорозі приблизний, для прямих потягів.</p>
+  <div id="lines"></div>
+</section>
+
+<section class="band tips" id="tips">
+  <h2>Перед виїздом</h2>
+  <dl>
+    <div><dt>Документи</dt><dd>З українським біометричним паспортом у Шенгені можна бути без візи до 90 днів протягом будь-яких 180. Правила в’їзду змінюються, тож звірте їх на <a href="https://travel-europe.europa.eu/">сайті ЄС</a>.</dd></div>
+    <div><dt>Квитки на потяг</dt><dd>Швидкісні потяги зазвичай дешевші, якщо купувати за кілька тижнів. На регіональних ціна здебільшого стала, поспішати не треба.</dd></div>
+    <div><dt>Гроші</dt><dd>Євро приймають не всюди: у Швейцарії франк, в Угорщині форинт, у Чехії крона. Оплачуйте карткою в місцевій валюті, а не у валюті картки.</dd></div>
+    <div><dt>Розетки</dt><dd>Звичайна українська вилка підходить у більшості країн. Для Швейцарії та Італії візьміть перехідник, для Великої Британії та Ірландії він обов’язковий.</dd></div>
+    <div><dt>Страхування</dt><dd>Оформіть медичний поліс на всі дні поїздки. Для лиж або походів у горах перевірте, чи покриває він активний відпочинок і рятувальників.</dd></div>
+    <div><dt>Екстрений номер</dt><dd>112 працює в усіх країнах ЄС і у Швейцарії. Дзвінок безкоштовний.</dd></div>
+  </dl>
+</section>
+</main>
+<footer><span>Подорожі Європою</span><a href="#places">Обрати інший місяць</a></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+
+// Ілюстрація: віадук і потяг
+$('arches').innerHTML=Array.from({length:11},(_,i)=>{const x=i*120-60;
+  return `<path fill="var(--stone)" d="M${x} 338H${x+120}V470H${x+106}V402A46 46 0 0 0 ${x+14} 402V470H${x}Z"/><path fill="var(--shade)" d="M${x+106} 402h14v68h-14z"/>`}).join('');
+$('train').innerHTML=[330,480,630].map((x,n)=>`<path fill="var(--red)" d="${n<2?`M${x} 278h144v42h-144z`:`M${x} 278h100q36 4 50 42h-150z`}"/><path fill="#fff" opacity=".85" d="M${x} 310h${n<2?144:145}v4h-${n<2?144:145}z"/>`
+  +[12,44,76,108].slice(0,n<2?4:3).map(d=>`<path fill="var(--win)" d="M${x+d} 287h22v15h-22z"/>`).join('')+(n>1?`<path fill="var(--win)" d="M${x+108} 287q14 3 23 15h-23z"/>`:'')
+  +[28,112].map(d=>`<circle cx="${x+d}" cy="321" r="6" fill="#0d1f45"/>`).join('')).join('');
+
+// Напрямки: m — найкращі місяці (1–12)
+const places=[
+ {n:'Париж',c:'Франція',d:'3–4 дні',m:[4,5,6,9,10],t:'Музей Орсе зранку, набережні Сени ввечері. Квитки на Ейфелеву вежу беріть заздалегідь.',
+  s:`<path fill="#f7a8a0" d="M0 0h400v250H0z"/><circle cx="300" cy="80" r="34" fill="#fff3d0"/><path fill="#c9657a" d="M0 190h60v-22h50v14h60v-20h70v26h50v-18h60v12h50v68H0z"/><path fill="#1b2f63" d="M196 28h8l5 72q8 70 52 130h-32q-6-30-29-30t-29 30h-32q44-60 52-130z"/><path fill="#f7a8a0" d="M196 118h8l5 34h-18zM188 164h24l4 14h-32z"/><path fill="#1b2f63" d="M176 154h48v8h-48zM186 98h28v7h-28z"/><path fill="#27509f" d="M0 230h400v20H0z"/>`},
+ {n:'Амстердам',c:'Нідерланди',d:'2–3 дні',m:[4,5,6,7,8,9],t:'Канали найкраще видно з велосипеда або човна. Тюльпани в Кекенгофі цвітуть у квітні.',
+  s:`<path fill="#9cc8ea" d="M0 0h400v250H0z"/>`+[['#b23a2e',20,78,'M20 78 34 60 34 48 58 48 58 60 72 78z'],['#1b2f63',76,62,'M76 62 102 30 128 62z'],['#e58a3c',132,86,'M132 86h10V72h10V58h16v14h10v14h10z'],['#7b2f45',192,66,'M192 66 206 50 206 38 230 38 230 50 244 66z'],['#3a6ea8',248,82,'M248 82 274 50 300 82z'],['#c9503a',304,70,'M304 70h10V56h10V42h18v14h10v14h12z']].map(([f,x,y,p])=>`<path fill="${f}" d="${p}M${x} ${y}h${x==304?60:x==132?56:52}v${200-y}h-${x==304?60:x==132?56:52}z"/>`+[0,1,2].map(r=>[8,30].map(w=>`<path fill="#fff3d0" d="M${x+w} ${y+14+r*34}h13v20h-13z"/>`).join('')).join('')).join('')+`<path fill="#1f5a94" d="M0 200h400v50H0z"/><path fill="#fff3d0" d="M130 208h110l-14 18h-82z"/><path fill="#d42a20" d="M136 216h98l-8 10h-82z"/>`},
+ {n:'Рим',c:'Італія',d:'3–5 днів',m:[3,4,5,10,11],t:'Колізей і Форум займають цілий день. Влітку спека, тому краще весна або осінь.',
+  s:`<path fill="#ffc27a" d="M0 0h400v250H0z"/><path fill="#e88a55" d="M0 150q90-40 200-10t200-14v124H0z"/><path fill="#fbe3bf" d="M60 74q0-14 24-14h148l20 26 30 6 12 34h46v84H60z"/><path fill="#d9a878" d="M280 126h60v84h-60z"/>`+[0,1,2].map(r=>Array.from({length:r==2?8:r?7:5},(_,i)=>`<path fill="#8a4a3c" d="M${74+i*(r==2?33:31)} ${108+r*42}v-14a9 9 0 0 1 18 0v14z"/>`).join('')).join('')+`<path fill="#b06a4c" d="M60 114h224v4H60zM60 156h280v4H60z"/><path fill="#a4482f" d="M0 208h400v42H0z"/>`},
+ {n:'Лісабон',c:'Португалія',d:'3–4 дні',m:[3,4,5,6,9,10],t:'Жовтий трамвай 28 їде через Алфаму, а до океану в Кашкайші близько 40 хвилин потягом.',
+  s:`<path fill="#7fc4e8" d="M0 0h400v250H0z"/><path fill="#fff" d="M0 60h90v150H0zM310 40h90v170h-90z"/><path fill="#d9573f" d="M0 60 45 34 96 60zM304 40 360 12 400 32v8z"/><path fill="#3a78b8" d="M18 82h20v32H18zM54 82h20v32H54zM330 66h20v34h-20zM368 66h20v34h-20z"/><path fill="#c5dbe8" d="M0 206h400v44H0z"/><path stroke="#1b2f63" stroke-width="3" d="M0 48 400 24M200 36v32" fill="none"/><path fill="#fff" d="M120 82q0-14 14-14h132q14 0 14 14v14H120z"/><path fill="#f6bd16" d="M116 96h168v104H116z"/><path fill="#1b2f63" d="M128 106h40v42h-40zM180 106h40v42h-40zM232 106h40v42h-40zM126 200h148v10H126z"/><path fill="#fff" d="M116 158h168v6H116z"/><circle cx="200" cy="180" r="9" fill="#fff3d0"/><path fill="#1b2f63" d="M176 74h48v16h-48z"/><text x="200" y="87" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="sans-serif">28</text><path stroke="#6c8ba0" stroke-width="4" d="M130 212 90 250M270 212l40 38"/>`},
+ {n:'Санторіні',c:'Греція',d:'3–4 дні',m:[5,6,9,10],t:'Стежка від Фіри до Ої займає 3–5 годин. У липні й серпні людно, дорого й дуже вітряно.',
+  s:`<path fill="#ffd9a0" d="M0 0h400v250H0z"/><circle cx="88" cy="112" r="28" fill="#fff"/><path fill="#1f6fc4" d="M0 140h400v110H0z"/><path fill="#8a5a78" d="M0 140q40-24 90-10l40 10z"/><path fill="#fff" d="M150 250v-70h40v-46h110v-30h100v146z"/><path fill="#cddcf0" d="M280 134h20v116h-20zM190 180h14v70h-14z"/><path fill="#1646a0" d="M196 134a44 44 0 0 1 88 0z"/><path stroke="#1646a0" stroke-width="4" d="M240 92V72M232 79h16"/><path fill="#1646a0" d="M226 200v-24a14 14 0 0 1 28 0v24zM326 160v-18a11 11 0 0 1 22 0v18z"/><path fill="#e2447e" d="M330 250q-6-34 24-40 10-22 46-16v56z"/>`},
+ {n:'Церматт',c:'Швейцарія',d:'2–4 дні',m:[1,2,3,7,8,9,12],t:'Взимку лижі, влітку стежки з видом на Маттергорн. Авто в село не пускають, лише потяг.',
+  s:`<path fill="#5fa8e6" d="M0 0h400v250H0z"/><path fill="#a9cdf0" d="M0 170 80 110 150 160 280 130 340 100 400 140v110H0z"/><path fill="#fff" d="M80 210 172 92 196 34Q206 22 220 40L246 104 330 210z"/><path fill="#6d8fc4" d="M206 29Q214 30 220 40L246 104 330 210H226L236 150 212 104z"/><path fill="#1f5a50" d="M0 196q100-30 200 4t200-10v60H0z"/><path fill="#7a4630" d="M60 196h74v36H60zM270 200h62v32h-62z"/><path fill="#fff" d="M50 198 97 168l47 30zM262 202l39-26 39 26z"/><path fill="#ffd76a" d="M74 206h14v12H74zM106 206h14v12h-14zM284 208h12v11h-12zM308 208h12v11h-12z"/>`}
+];
+const mon=['січень','лютий','березень','квітень','травень','червень','липень','серпень','вересень','жовтень','листопад','грудень'];
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+// 3,4,5,10 -> «березень–травень, жовтень»
+const span=m=>{const r=[];let a=[...m];
+  if(a.includes(12)&&a.includes(1)){const i=a.findIndex((v,k)=>k&&v!==a[k-1]+1);a=[12,...a.slice(0,i),...a.slice(i,-1)]}
+  a.forEach(v=>{const l=r.at(-1);l&&l[1]%12+1===v?l[1]=v:r.push([v,v])});
+  return r.map(([x,y])=>x===y?mon[x-1]:mon[x-1]+'–'+mon[y-1]).join(', ')};
+
+$('cards').innerHTML=places.map(p=>`<article><svg viewBox="0 0 400 250" role="img" aria-label="${p.n}, малюнок">${p.s}</svg><h3>${p.n}</h3><small>${p.c}, ${p.d}</small><p>${p.t}</p><small>Найкраще: ${span(p.m)}</small></article>`).join('');
+$('months').innerHTML=['Будь-коли',...mon.map(cap)].map((t,i)=>`<button type="button" data-m="${i}">${t}</button>`).join('');
+
+const show=m=>{
+  let k=0;
+  [...$('cards').children].forEach((el,i)=>{const ok=!m||places[i].m.includes(m);el.hidden=!ok;k+=ok});
+  for(const b of $('months').children)b.setAttribute('aria-pressed',+b.dataset.m===m);
+  $('count').textContent=m?`${cap(mon[m-1])}: ${k} ${k===1?'місце':k<5?'місця':'місць'} з ${places.length}, де тоді найкращий сезон.`:'Оберіть місяць, і залишаться місця, де тоді найкращий сезон.';
+};
+$('months').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.m)});
+show(0);
+
+// Маршрути: [місто, ночей]
+const routes=[
+ {n:'Столиці північного заходу',s:[['Париж',3],['Брюссель',1],['Амстердам',3]],t:'Париж – Брюссель близько 1 год 25 хв, Брюссель – Амстердам близько 2 год.'},
+ {n:'Класична Італія',s:[['Рим',3],['Флоренція',2],['Венеція',2]],t:'Рим – Флоренція близько 1 год 35 хв, Флоренція – Венеція близько 2 год 15 хв.'},
+ {n:'Уздовж Дунаю',s:[['Відень',3],['Братислава',1],['Будапешт',3]],t:'Відень – Братислава близько 1 год, Братислава – Будапешт близько 2 год 30 хв.'}
+];
+$('lines').innerHTML=routes.map(r=>`<article><h3>${r.n}</h3><ol class="line">${r.s.map(([c,k])=>`<li style="flex:${k+1} 1 0"><b>${c}</b><span>${k} ${k===1?'ніч':'ночі'}</span></li>`).join('')}</ol><p>${r.t}</p></article>`).join('');
+}
+</script>
+</body>
+</html>
